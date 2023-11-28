@@ -20,7 +20,7 @@ Only for the robots and the server:
 
 ## Generate ssh keys
 
-Change <username@mail.com> to your Dante email account.
+Change <username@mail.com> to your Github email account.
 
     ssh-keygen -t ed25519 -C "your_email@example.com"
     cat ~/.ssh/id_ed25519.pub
@@ -33,7 +33,7 @@ copy that key into your gitlab account (Click on your profile picture -> "Edit p
 
 ## Setup scripts structure
 
-    cd ~ && git clone git@dante.isr.tecnico.ulisboa.pt:socrob_at_home/scripts.git
+    cd ~ && git clone git@github.com:IRS-group/scripts.git
     cd ~/scripts/fresh_installation_useful_scripts/ && ./install_recommended_pkgs.sh
     echo "# personal configuration starts here" >> ~/.bashrc
     echo "source ~/scripts/permanent.sh" >> ~/.bashrc
@@ -84,7 +84,7 @@ https://developer.nvidia.com/cuda-11.1.0-download-archive?target_os=Linux&target
     catkin init
     catkin build
     cd ~/tiago_ws/src
-    git clone -b ros-noetic git@dante.isr.tecnico.ulisboa.pt:socrob_at_home/isr_tiago.git
+    git clone -b ros-noetic git@github.com:IRS-group/isr_tiago.git
     cd isr_tiago/
     ./repository.debs
     source ~/tiago_ws/devel/setup.bash

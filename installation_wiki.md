@@ -84,7 +84,7 @@ https://developer.nvidia.com/cuda-11.1.0-download-archive?target_os=Linux&target
     catkin init
     catkin build
     cd ~/tiago_ws/src
-    git clone -b ros-noetic git@github.com:IRS-group/isr_tiago.git
+    git clone -b [YOUR_BRANCH_NAME] --single-branch git@github.com:IRS-group/isr_tiago.git
     cd isr_tiago/
     ./repository.debs
     source ~/tiago_ws/devel/setup.bash

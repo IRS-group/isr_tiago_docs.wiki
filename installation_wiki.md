@@ -27,7 +27,7 @@ Change <username@mail.com> to your Github email account.
     eval `ssh-agent -s`
     ssh-add ~/.ssh/id_ed25519
 
-copy that key into your gitlab account (Click on your profile picture -> "Edit profile" -> SSH Keys -> Past key -> Add key)
+copy that key into your GitHub account (Click on your profile picture -> "Edit profile" -> SSH Keys -> Past key -> Add key)
 
 ---
 

@@ -43,7 +43,18 @@ If set to ```true``` the ```visualization``` argument will enable the visualizat
 
 #### YCB Kit
 
+In order to use the YCB dataset from Vislab, one must get permission to play with their dataset. Talk with Rodrigo Serra or directly with Nuno Duarte from Vislab.
+
 #### Dataset
 
-#### Model Download
+Please find listed below some useful links regarding the dataset:
+- <a href="https://ulisboa-my.sharepoint.com/:b:/g/personal/ist181245_tecnico_ulisboa_pt/EU7bnq8gsSRAvVtzV2U3fb8Bv-IHRJ21fte0jiLJonSJnQ?e=lYrbDR">The list of objects</a>;
 
+- <a href="https://universe.roboflow.com/socrob/testbed_isr" target="_blank">ISR Testbed Dataset</a>;
+
+
+#### Deploy Model
+
+Follow the same instructions described for the Simulation dataset. Use this link to download the real model.
+
+Do not forget to change the argument ```model_name``` on the launch file.

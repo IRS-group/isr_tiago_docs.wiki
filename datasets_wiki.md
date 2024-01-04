@@ -55,6 +55,6 @@ Please find listed below some useful links regarding the dataset:
 
 #### Deploy Model
 
-Follow the same instructions described for the Simulation dataset. Use this link to download the real model.
+Follow the same instructions described for the Simulation dataset. Use this <a href="https://ulisboa-my.sharepoint.com/:f:/g/personal/ist181245_tecnico_ulisboa_pt/EjRxgMk6Ll9Iu0ZaqJWmoYgB6-_fF-7KsN5S9ATTN4dEjg?e=crjxee" target="_blank">link</a> to download the real model.
 
 Do not forget to change the argument ```model_name``` on the launch file.

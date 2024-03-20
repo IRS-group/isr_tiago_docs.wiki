@@ -93,6 +93,8 @@ https://developer.nvidia.com/cuda-11.1.0-download-archive?target_os=Linux&target
 
 ---
 
+If you intend on using simulation on our simulated testbed download the models from the following [link](https://ulisboa-my.sharepoint.com/:f:/g/personal/ist181245_tecnico_ulisboa_pt/Eu9F6GmDl5ZMoOdg-dMUz7UBUqc3M22lsoRDrmM6otBqlQ?e=JcAGF1). Add the **model** folder to this repository.
+
 ## Setup TIAGo drivers and simulation
 
     sudo apt update

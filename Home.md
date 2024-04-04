@@ -31,4 +31,6 @@
 
 [Tips and Tools](tips_and_tools)
 
+[IPs](internet_ports)
+
 [RoboCup2023](robocup_2023)

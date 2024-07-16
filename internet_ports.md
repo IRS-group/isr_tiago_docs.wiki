@@ -6,6 +6,7 @@ BOB/Dali Laptop's
 192.168.1.103 development <br/>
 192.168.1.110 carlos-ASUS-TUF <br/>
 192.168.1.111 pal3 <br/>
+192.168.1.120 dolores <br/>
 
 ----
 Team Laptop's
@@ -15,6 +16,8 @@ Team Laptop's
 192.168.1.201 rodrigo <br/>
 192.168.1.203 afonso <br/>
 192.168.1.205 nabais <br/>
+192.168.1.209 patricia <br/>
+192.168.1.210 catarina <br/>
 
 ----
 Past Team Members IP's

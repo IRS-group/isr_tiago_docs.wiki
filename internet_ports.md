@@ -16,6 +16,7 @@ Team Laptop's
 192.168.1.201 rodrigo <br/>
 192.168.1.202 lore (lore-ThinkPad-P1) <br/>
 192.168.1.203 afonso <br/>
+192.168.1.204 andre <br/>
 192.168.1.205 nabais <br/>
 192.168.1.209 patricia <br/>
 192.168.1.210 catarina <br/>
@@ -24,7 +25,6 @@ Team Laptop's
 Past Team Members IP's
 ----
 
-192.168.1.204 pedro <br/>
 192.168.1.206 thijs <br/>
 192.168.1.207 diogo <br/>
 192.168.1.208 rafael <br/>

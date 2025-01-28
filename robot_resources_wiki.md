@@ -111,12 +111,26 @@ scp_to_asus1 <source_path> <destination_path>
 scp_from_asus1 <source_path> <destination_path>
 ```
 
-NTP Update
+Time Synchronization Setup with NTP (`ntpd`)
 ===================
 
 [PAL Support Issue](https://support.pal-robotics.com/support/solutions/articles/4000147317-setup-time-synchronization-with-ntp-in-the-robot)
 
-Manually force time update:
+Force manual update on the robot:
+```
+tiago_lan
+su
+rw
+chroot /ro
+systemctl status ntp.service
+sudo systemctl restart ntp.service
+ntpq -p
+exit
+ro
+```
+
+
+(Previous Instructions) Manually force time update:
 ```
 tiago_lan
 enter_rw

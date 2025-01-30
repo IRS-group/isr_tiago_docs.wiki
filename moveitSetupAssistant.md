@@ -1,14 +1,4 @@
 
-<style>
-  .resize-img {
-    width: 50%;
-    margin-bottom: 20px;
-  }
-  .resize-img-group {
-    width: 80%; 
-  }
-</style>
-
 # MoveIt Setup Assistant
 
 This documentation explains how to run the MoveIt Setup Assistant to update the robot's SRDF (Semantic Robot Description Format) file. The MoveIt Setup Assistant is a powerful tool that helps configure and customize your robot's MoveIt package for motion planning. It allows you to define key components of your robot, such as joints, links, and sensors, and set up planners and controllers. 
@@ -26,18 +16,13 @@ Before any changes take place, it is recommended to backup the packages `tiago_d
 
 ### 2. Running MoveIt Setup Assistant
 
-Using the development computer do
+Using the development computer, run:
 ```
 roslaunch moveit_setup_assistant setup_assistant.launch
 ```
 and you should get the following window:
 
-<div style="display: flex; justify-content: space-around; text-align: center;">
-  <div>
-    <h3>MoveIt Setup Assistant</h3>
-    <img class="resize-img" src="../images/tiagoSetupAssistant/1.png">
-  </div>
-</div>
+![MoveIt Setup Assistant](../images/tiagoSetupAssistant/1.png)
 
 Please proceed by creating a new MoveIt configuration file. Please load the following xacro file:
 ```
@@ -58,47 +43,15 @@ as a guide for the configurations ahead.
 
 The images below should work as a configuration reference:
 
-<div style="display: flex; justify-content: space-around; text-align: center;">
-  <div>
-    <h3>Self-Collisions</h3>
-    <img class="resize-img-group" src="../images/tiagoSetupAssistant/2.png">
-  </div>
-  <div>
-    <h3>Virtual Joints</h3>
-    <img class="resize-img-group" src="../images/tiagoSetupAssistant/3.png">
-  </div>
-</div>
+![Self-Collisions](../images/tiagoSetupAssistant/2.png) ![Virtual Joints](../images/tiagoSetupAssistant/3.png)
 
-<div style="display: flex; justify-content: space-around; text-align: center;">
-  <div>
-    <h3>Planning Groups</h3>
-    <img class="resize-img-group" src="../images/tiagoSetupAssistant/4.png">
-  </div>
-  <div>
-    <h3>Robot Poses</h3>
-    <img class="resize-img-group" src="../images/tiagoSetupAssistant/5.png">
-  </div>
-</div>
+![Planning Groups](../images/tiagoSetupAssistant/4.png) ![Robot Poses](../images/tiagoSetupAssistant/5.png)
 
-<div style="display: flex; justify-content: space-around; text-align: center; margin-bottom: 20px">
-  <div>
-    <h3>End Effectors</h3>
-    <img class="resize-img-group" src="../images/tiagoSetupAssistant/6.png">
-  </div>
-  <div>
-    <h3>Passive Joints</h3>
-    <img class="resize-img-group" src="../images/tiagoSetupAssistant/7.png">
-  </div>
-</div>
+![End Effectors](../images/tiagoSetupAssistant/6.png) ![Passive Joints](../images/tiagoSetupAssistant/7.png)
 
 At the end, please save the package as `tiagocustom_moveit_config` in `tiago_ws` as shown below:
 
-<div style="display: flex; justify-content: space-around; text-align: center;">
-  <div>
-    <h3>Saving Configuration Files</h3>
-    <img class="resize-img" src="../images/tiagoSetupAssistant/8.png">
-  </div>
-</div>
+![Saving Configuration Files](../images/tiagoSetupAssistant/8.png)
 
 ### 3. Move the new xacro file to the robot
 
@@ -117,7 +70,6 @@ scp pal@192.168.1.23:/home/pal/tiago_ws/src/tiagocustom_moveit_config/config/tia
 # Rename the file
 mv tiago.srdf tiago_robotiq_2f-140.srdf
 ```
-
 
 ### 4. Restart the robot
 

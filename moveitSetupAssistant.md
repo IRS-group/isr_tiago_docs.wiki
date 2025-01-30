@@ -22,7 +22,7 @@ roslaunch moveit_setup_assistant setup_assistant.launch
 ```
 and you should get the following window:
 
-![MoveIt Setup Assistant](../images/tiagoSetupAssistant/1.png)
+![MoveIt Setup Assistant](/images/tiagoSetupAssistant/1.png)
 
 Please proceed by creating a new MoveIt configuration file. Please load the following xacro file:
 ```
@@ -43,15 +43,15 @@ as a guide for the configurations ahead.
 
 The images below should work as a configuration reference:
 
-![Self-Collisions](../images/tiagoSetupAssistant/2.png) ![Virtual Joints](../images/tiagoSetupAssistant/3.png)
+![Self-Collisions](/images/tiagoSetupAssistant/2.png) ![Virtual Joints](/images/tiagoSetupAssistant/3.png)
 
-![Planning Groups](../images/tiagoSetupAssistant/4.png) ![Robot Poses](../images/tiagoSetupAssistant/5.png)
+![Planning Groups](/images/tiagoSetupAssistant/4.png) ![Robot Poses](/images/tiagoSetupAssistant/5.png)
 
-![End Effectors](../images/tiagoSetupAssistant/6.png) ![Passive Joints](../images/tiagoSetupAssistant/7.png)
+![End Effectors](/images/tiagoSetupAssistant/6.png) ![Passive Joints](/images/tiagoSetupAssistant/7.png)
 
 At the end, please save the package as `tiagocustom_moveit_config` in `tiago_ws` as shown below:
 
-![Saving Configuration Files](../images/tiagoSetupAssistant/8.png)
+![Saving Configuration Files](/images/tiagoSetupAssistant/8.png)
 
 ### 3. Move the new xacro file to the robot
 

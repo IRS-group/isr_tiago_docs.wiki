@@ -22,7 +22,7 @@ roslaunch moveit_setup_assistant setup_assistant.launch
 ```
 and you should get the following window:
 
-![MoveIt Setup Assistant](images/tiagoSetupAssistant/1.png)
+![MoveIt Setup Assistant](https://github.com/IRS-group/isr_tiago_docs/blob/master/images/tiagoSetupAssistant/1.png?raw=true)
 
 Please proceed by creating a new MoveIt configuration file. Please load the following xacro file:
 ```

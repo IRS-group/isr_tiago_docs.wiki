@@ -43,15 +43,15 @@ as a guide for the configurations ahead.
 
 The images below should work as a configuration reference:
 
-![Self-Collisions](/images/tiagoSetupAssistant/2.png) ![Virtual Joints](/images/tiagoSetupAssistant/3.png)
+![Self-Collisions](https://github.com/IRS-group/isr_tiago_docs/blob/master/images/tiagoSetupAssistant/2.png?raw=true) ![Virtual Joints](https://github.com/IRS-group/isr_tiago_docs/blob/master/images/tiagoSetupAssistant/3.png?raw=true)
 
-![Planning Groups](/images/tiagoSetupAssistant/4.png) ![Robot Poses](/images/tiagoSetupAssistant/5.png)
+![Planning Groups](https://github.com/IRS-group/isr_tiago_docs/blob/master/images/tiagoSetupAssistant/4.png?raw=true) ![Robot Poses](https://github.com/IRS-group/isr_tiago_docs/blob/master/images/tiagoSetupAssistant/5.png?raw=true)
 
-![End Effectors](/images/tiagoSetupAssistant/6.png) ![Passive Joints](/images/tiagoSetupAssistant/7.png)
+![End Effectors](https://github.com/IRS-group/isr_tiago_docs/blob/master/images/tiagoSetupAssistant/6.png?raw=true) ![Passive Joints](https://github.com/IRS-group/isr_tiago_docs/blob/master/images/tiagoSetupAssistant/7.png?raw=true)
 
 At the end, please save the package as `tiagocustom_moveit_config` in `tiago_ws` as shown below:
 
-![Saving Configuration Files](/images/tiagoSetupAssistant/8.png)
+![Saving Configuration Files](https://github.com/IRS-group/isr_tiago_docs/blob/master/images/tiagoSetupAssistant/8.png?raw=true)
 
 ### 3. Move the new xacro file to the robot
 

@@ -116,18 +116,8 @@ Time Synchronization Setup with NTP (`ntpd`)
 
 [PAL Support Issue](https://support.pal-robotics.com/support/solutions/articles/4000147317-setup-time-synchronization-with-ntp-in-the-robot)
 
-Force manual update on the robot:
-```
-tiago_lan
-su
-systemctl status ntp.service
-sudo systemctl restart ntp.service
-ntpq -p
-exit
-```
 
-
-(Previous Instructions) Manually force time update:
+Manually force time update:
 ```
 tiago_lan
 sudo service ntp stop

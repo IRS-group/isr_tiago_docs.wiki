@@ -66,7 +66,7 @@ chroot /ro
 # Access correct directory
 cd /opt/pal/ferrum/share/tiago_moveit_config/config/srdf
 # Copy the file via scp
-scp pal@192.168.1.23:/home/pal/tiago_ws/src/tiagocustom_moveit_config/config/tiago.srdf
+scp pal@192.168.1.23:/home/pal/tiago_ws/src/tiagocustom_moveit_config/config/tiago.srdf .
 # Rename the file
 mv tiago.srdf tiago_robotiq_2f-140.srdf
 ```

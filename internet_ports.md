@@ -5,6 +5,7 @@ BOB/Dali Laptop's
 192.168.1.101 pal2-Tiago <br/>
 192.168.1.102 pal3 <br/>
 192.168.1.103 development <br/>
+192.168.1.104 jetson <br/>
 
 192.168.1.120 dolores <br/>
 

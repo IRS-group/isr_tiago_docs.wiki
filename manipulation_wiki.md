@@ -11,3 +11,5 @@
 [Place](place_wiki)
 
 [Pick](Pick)
+
+[Teleoperation with Space Mouse](teleop_spnav)

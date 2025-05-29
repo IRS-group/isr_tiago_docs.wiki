@@ -10,6 +10,13 @@ BOB/Dali Laptop's
 192.168.1.120 dolores <br/>
 
 ----
+Lola/Booster
+----
+
+192.168.1.150 motion control board <br/>
+192.168.1.151 perception board <br/>
+
+----
 Team Laptop's
 ----
 
